@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #77A67E;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 90px; 
+  padding-bottom: 40px;
+}
+
+body {
+  background-color: #0D0D0D;
+  width: 90%;
+  max-width: 500px;
+  min-height: fit-content;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+.Menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 70px;
+  background-color: #0D0D0D;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  z-index: 1000;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.Menu button {
+  padding: 8px 15px;
+  font-size: 0.9em;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #4563BF;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.Menu button:hover {
+  background-color: #6289D9;
+}
+
+
+.Menu button.active {
+  background-color: #91BBF2;
+  color: #0D0D0D;
+}
+
+
+h1 {
+  color: #91BBF2;
+  font-size: 2em;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+p {
+  color: #aaaaaa;
+  font-size: 0.9em;
+  margin-bottom: 20px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+label {
+  color: #FFFFFF;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 1em;
+}
+
+
+select#dificuldade {
+  width: 100%;
+  padding: 12px;
+  font-size: 1em;
+  font-weight: bold;
+  background-color: #1a1a1a;
+  color: #91BBF2;
+  border: 2px solid #4563BF;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  outline: none;
+}
+
+.game-input {
+  width: 100%;
+  height: 55px;
+  font-size: 1.6em;
+  font-weight: bold;
+  text-align: center;
+  background-color: #91BBF2;
+  color: #0D0D0D;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.game-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 1.2em;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #4563BF;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-bottom: 20px;
+}
+
+.game-btn:hover {
+  background-color: #6289D9;
+}
+
+
+.game-btn:disabled, .game-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #333;
+  color: #555;
+}
+
+
+.resultado-box {
+  width: 100%;
+  padding: 15px;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  text-align: center;
+  color: #aaa;
+  font-size: 1.1em;
+  font-weight: 500;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+}
+
+
+.quente { color: #D96262; border-color: #D96262; background-color: #2e1a1a; } 
+.morno { color: #eebb44; border-color: #eebb44; background-color: #2e281a; } 
+.frio { color: #6289D9; border-color: #6289D9; background-color: #1a1e2e; } 
+.vitoria { color: #77A67E; border-color: #77A67E; background-color: #1a2e1e; font-weight: bold; font-size: 1.2em; } 

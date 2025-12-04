@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuckN</title>
+    
+    <link rel="stylesheet" href="./JogoStyle.css">
+</head>
+<body>
+    
+    <div class="Menu">
+        <button type="button" onclick="window.location.href='./index.html'">Calculadora</button>
+        <button type="button" onclick="window.location.href='./Tabuada.html'">Tabuada</button>
+        <button type="button" class="active" onclick="window.location.href='./jogo.html'">NumberTest</button>
+    </div>
+
+    <h1>LuckN</h1>
+    <p>LuckN é um jogo de adivinhação: basta inserir seu palpite de qual número foi sorteado. Teste sua sorte ou seja sucumbido pelo azar</p>
+    
+    <label for="dificuldade">Escolha a dificuldade:</label>
+    <select id="dificuldade" name="dificuldade">
+        <option value="Criança">Criança(1-2)</option>
+        <option value="facil">Fácil(1-5)</option>
+        <option value="medio">Médio(1-7)</option>
+        <option value="normal">Normal(1-10)</option>
+        <option value="dificil">Difícil(1-50)</option>
+        <option value="impossivel">Impossível(1-1000000)</option>
+    </select>
+    <script src="./JogoScirpt.js"></script>
+</body>
+</html>
